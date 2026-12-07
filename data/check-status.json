@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-06T08:50:09Z",
+  "checkedAt": "2026-12-07T09:47:55Z",
   "manualReviewedAt": "2026-11-21",
   "method": "Official website text fingerprint; detects differences, never authorizes changed rewards.",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Richart 權益及注意事項",
       "url": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20261103171652257/index.html",
       "status": "unchanged",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [],
         "removed": []
@@ -21,7 +21,7 @@
       "name": "中信 LINE Pay 回饋計畫",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
       "status": "unchanged",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [],
         "removed": []
@@ -33,18 +33,20 @@
       "name": "中信 LINE Pay 指定店家優惠",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [
-          "2026/11/29~2026/12/5",
           "2026/11/30~2026/12/31",
           "2026/12/1~2026/12/31"
         ],
         "removed": [
-          "2026/11/1~2026/11/30"
+          "2026/11/1~2026/11/30",
+          "2026/11/1～2026/11/30",
+          "最高85折+LINE POINTS 5%",
+          "現折NT500元+ LINE POINTS 5%"
         ]
       },
-      "hash": "27da4d78de81adefdda1b8b818faca6785c7830dd0b0e1e1b5deeb064e372b82",
+      "hash": "982c0a97ee2fa09aabddd475912b313d222664fa5713516e24624d6e2aaf7cdb",
       "firstDetectedAt": "2026-11-30T09:50:22Z"
     },
     {
@@ -52,24 +54,26 @@
       "name": "中信 LINE Pay 旅遊加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [
           "(2)每筆回饋上限2,000點",
           "(含國內外一般消費回饋1%)",
           "*LINE POINTS 18%回饋：加碼17%點數回饋+原國內外一般消費1%回饋，加碼回饋每筆回饋上限2,000點，限量 100 組，每個帳號限用 1 次",
-          "2026/11/29~2026/12/5",
           "2026/12/1~2026/12/31",
-          "2026/12/1～2027/3/31"
+          "2026/12/1～2027/3/31",
+          "持中國信託LINE Pay卡於KKday指定連結網頁刷卡消費，輸入代碼享指定類別滿NT4,000元最高18%回饋"
         ],
         "removed": [
           "(限LINE Pay Visa卡適用)",
+          "2026/11/17~2026/12/3",
           "2026/11/1~2026/11/30",
-          "LINE Pay支付/Visa卡",
-          "預計2026/12/1公告"
+          "LINE POINTS 20%回饋：黑色星期五加碼19%點數回饋+原國內外一般消費1%回饋，加碼回饋每筆回饋上限3,000點",
+          "LINE POINTS加碼回饋點數將於客戶實際完成消費後90個營業日內完成入點，加碼點數回饋以實際卡片支付金額x加碼回饋率後四捨五入計算，回饋點數為「一般點數」，相關資訊可於LINE POINTS內「一般點數」查詢。持卡人一旦完成符合活動資格，即表示同意Hotels.com將其訂單詳細資料提供給中國信託銀行，做為加碼發放LINE POINTS點數至持卡人的LINE Pay帳戶之依據。",
+          "LINE POINTS回饋"
         ]
       },
-      "hash": "aad39fac552e3eeb97e7048ec3eff69381c3a91aeaa2509577688cb842db80ee",
+      "hash": "d3aa28beb5ac73d878cc09a32db1bf921cb9c02ef455fec9fa38932f4217db85",
       "firstDetectedAt": "2026-11-30T09:50:22Z"
     },
     {
@@ -77,7 +81,7 @@
       "name": "中信華航哩程與加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html",
       "status": "unchanged",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [],
         "removed": []
@@ -89,7 +93,7 @@
       "name": "中信華航卡別福利",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/feature.html",
       "status": "unchanged",
-      "lastSuccessAt": "2026-12-06T08:50:09Z",
+      "lastSuccessAt": "2026-12-07T09:47:55Z",
       "diff": {
         "added": [],
         "removed": []
