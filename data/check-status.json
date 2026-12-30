@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T08:17:39Z",
+  "checkedAt": "2026-12-30T07:52:44Z",
   "manualReviewedAt": "2026-11-21",
   "method": "Official website text fingerprint; detects differences, never authorizes changed rewards.",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Richart 權益及注意事項",
       "url": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20261103171652257/index.html",
       "status": "unchanged",
-      "lastSuccessAt": "2026-12-29T08:17:39Z",
+      "lastSuccessAt": "2026-12-30T07:52:44Z",
       "diff": {
         "added": [],
         "removed": []
@@ -20,19 +20,34 @@
       "id": "line_rules",
       "name": "中信 LINE Pay 回饋計畫",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
-      "status": "unchanged",
-      "lastSuccessAt": "2026-12-29T08:17:39Z",
+      "status": "changed",
+      "lastSuccessAt": "2026-12-30T07:52:44Z",
       "diff": {
-        "added": [],
-        "removed": []
+        "added": [
+          "*適用期間：2027/1/1~2027/12/31",
+          "*適用期間：2027/1/1~2027/6/30",
+          "LINE POINTS",
+          "LINE Pay卡",
+          "LINE Pay卡消費回饋、國外最高2.8%優惠｜中國信託",
+          "LINE Pay聯名卡回饋計劃"
+        ],
+        "removed": [
+          "*適用期間：2026/7/1~2026/12/31",
+          "115年LINE Pay聯名卡回饋計劃",
+          "LINE POINTS 點數僅適用於本計劃範圍，LINE POINTS 點數並不構成持卡人之資產，持卡人不得要求本行將累積之 LINE POINTS 點數折合現金、兌換成紅利點數或其它非本計劃所述之使用方式。",
+          "LINE POINTS 點數回饋時點客戶未綁定或已取消綁定中國信託 LINE Pay 卡、或註銷 LINE Pay 帳號或註銷 LINE 會員帳號，將視同放棄無法取得 LINE POINTS 點數回饋資格，並無法取得 LINE POINTS 點數，事後不得要求中國信託補發或折換現金。",
+          "LINE POINTS點數回饋時間及未盡事項均依中國信託銀行官網/最新優惠公告及中國信託實際作業時間為主。",
+          "LINE Pay 卡 LINE POINTS 回饋計劃適用期間自民國115年1月1日起至民國115年12月31日止。"
+        ]
       },
-      "hash": "acd1f52f75542ebc2f4d9bcdf3b63c06c0aebcfbab72b83da420e863b0e65c80"
+      "hash": "da0b0780a11aa19a7be53bcc55edb593925de1b19237aa74e40b04d68e9b181f",
+      "firstDetectedAt": "2026-12-30T07:52:44Z"
     },
     {
       "id": "line_offers",
       "name": "中信 LINE Pay 指定店家優惠",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/store.html",
-      "status": "changed",
+      "status": "error",
       "lastSuccessAt": "2026-12-29T08:17:39Z",
       "diff": {
         "added": [
@@ -47,65 +62,92 @@
           "現折NT500元+ LINE POINTS 5%"
         ]
       },
-      "hash": "dd25a7fa3d6b4f89ff89d7d116835f1c52c07d0634c265c6d1fa77baaf077419",
-      "firstDetectedAt": "2026-11-30T09:50:22Z"
+      "error": "RuntimeError: Mandatory official rule markers were not found",
+      "needsManualReview": true
     },
     {
       "id": "line_travel",
       "name": "中信 LINE Pay 旅遊加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-29T08:17:39Z",
+      "lastSuccessAt": "2026-12-30T07:52:44Z",
       "diff": {
         "added": [
-          "(2)每筆回饋上限2,000點",
+          "(2)加碼14%回饋上限1,000點",
+          "(2027/1適用)",
           "(含國內外一般消費回饋1%)",
-          "*LINE POINTS 18%回饋：加碼17%點數回饋+原國內外一般消費1%回饋，加碼回饋每筆回饋上限2,000點，限量 100 組，每個帳號限用 1 次",
-          "2026/12/1~2026/12/31",
-          "2026/12/1～2027/3/31",
-          "持中國信託LINE Pay卡於KKday指定連結網頁刷卡消費，輸入代碼享指定類別滿NT4,000元最高18%回饋"
+          "(含國內外一般消費回饋1%，加碼14%每筆回饋上限1,000點)",
+          ")的飯店預訂 1 晚至 28 晚，於實際完成入住後可獲得10%",
+          ")的飯店預訂 1 晚至 28 晚，於實際完成入住後可獲得18%"
         ],
         "removed": [
+          "(2)每筆回饋上限1,500點",
+          "(2)每筆回饋上限360點",
+          "(含國外國內外一般消費回饋1%)",
           "(限LINE Pay Visa卡適用)",
-          "2026/11/17~2026/12/3",
-          "2026/11/1~2026/11/30",
-          "LINE POINTS 20%回饋：黑色星期五加碼19%點數回饋+原國內外一般消費1%回饋，加碼回饋每筆回饋上限3,000點",
-          "LINE POINTS加碼回饋點數將於客戶實際完成消費後90個營業日內完成入點，加碼點數回饋以實際卡片支付金額x加碼回饋率後四捨五入計算，回饋點數為「一般點數」，相關資訊可於LINE POINTS內「一般點數」查詢。持卡人一旦完成符合活動資格，即表示同意Hotels.com將其訂單詳細資料提供給中國信託銀行，做為加碼發放LINE POINTS點數至持卡人的LINE Pay帳戶之依據。",
-          "LINE POINTS回饋"
+          "(需以LINE Pay APP進入活動頁面)",
+          "+ LINE POINTS 5%"
         ]
       },
-      "hash": "d3aa28beb5ac73d878cc09a32db1bf921cb9c02ef455fec9fa38932f4217db85",
+      "hash": "e230a0db41ce94ce4066d29557f526a1193540f7509690399663580638c9b394",
       "firstDetectedAt": "2026-11-30T09:50:22Z"
     },
     {
       "id": "air_rules",
       "name": "中信華航哩程與加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html",
-      "status": "unchanged",
-      "lastSuccessAt": "2026-12-29T08:17:39Z",
+      "status": "changed",
+      "lastSuccessAt": "2026-12-30T07:52:44Z",
       "diff": {
-        "added": [],
-        "removed": []
+        "added": [
+          "*2026/9/16 起調整酬賓機票兌換標準，詳見中華航空官網說明",
+          "*臺灣往返香港、廣島、鹿兒島、沖繩、熊本、釜山之航線，即使實際兌換航班非「充足」級別，仍可以上表固定哩程數兌換",
+          "2027/1/1~2027/8/31",
+          "中信華航聯名卡｜鼎尊／璀璨／商務御璽三大哩程卡比較｜全球航線機票 86 折起",
+          "優惠期間為2027/1/1~2027/8/31止(若有各別載明活動期間，以載明公告期間為主)。",
+          "優惠活動刷卡交易名稱由系統依據以中華航空聯名卡刷卡交易之入帳資料判斷。"
+        ],
+        "removed": [
+          "*2026/09/16 起調整哩程兌換標準，詳見",
+          "2026/7/1~2026/12/31",
+          "中國信託中華航空悠遊聯名卡｜鼎尊／璀璨／商務御璽三大哩程卡比較｜全球航線機票 86 折起",
+          "優惠期間為2026/7/1~2026/12/31止(若有各別載明活動期間，以載明公告期間為主)。",
+          "優惠活動刷卡交易名稱由系統依據以中信華航悠遊聯名卡刷卡交易之入帳資料判斷。",
+          "新戶核卡30天消費滿額NT888元"
+        ]
       },
-      "hash": "922d06fbd2dc6960e4f2963f841dc52821056457da64e8be38cf60d639565597"
+      "hash": "6b4f6357819774c3e3aaa55881bcae7e9e2bd1c8da39ed9caec96149927ad42c",
+      "firstDetectedAt": "2026-12-30T07:52:44Z"
     },
     {
       "id": "air_perks",
       "name": "中信華航卡別福利",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/feature.html",
-      "status": "unchanged",
-      "lastSuccessAt": "2026-12-29T08:17:39Z",
+      "status": "changed",
+      "lastSuccessAt": "2026-12-30T07:52:44Z",
       "diff": {
-        "added": [],
-        "removed": []
+        "added": [
+          "中信華航聯名卡｜鼎尊／璀璨／商務御璽三大哩程卡比較｜全球航線機票 86 折起",
+          "指定住宿NT7,700元起",
+          "機場停車全年24次，每次最高30天"
+        ],
+        "removed": [
+          "中國信託中華航空悠遊聯名卡｜鼎尊／璀璨／商務御璽三大哩程卡比較｜全球航線機票 86 折起",
+          "指定住宿NT4,100元起",
+          "摘星美饌享NT700元優惠折扣",
+          "旅行平安險 NT 5,000 萬元",
+          "機場停車不限次數，每次最高30天",
+          "海外全程險 NT 1,000 萬元"
+        ]
       },
-      "hash": "0fc89d2f1bf9ca9816dbc237a4ebb60bc4d4d5a95c9b6067bb7aaaa45a269ff1"
+      "hash": "9229247a467842751d6888a7705ae076a3138dfccb9d7d6f9e4c2013120c4489",
+      "firstDetectedAt": "2026-12-30T07:52:44Z"
     }
   ],
   "summary": {
-    "unchanged": 4,
+    "unchanged": 1,
     "baseline": 0,
-    "changed": 2,
-    "errors": 0
+    "changed": 4,
+    "errors": 1
   }
 }
