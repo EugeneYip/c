@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T07:52:44Z",
+  "checkedAt": "2026-12-31T07:55:34Z",
   "manualReviewedAt": "2026-11-21",
   "method": "Official website text fingerprint; detects differences, never authorizes changed rewards.",
   "sources": [
@@ -8,20 +8,35 @@
       "id": "richart",
       "name": "Richart 權益及注意事項",
       "url": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20261103171652257/index.html",
-      "status": "unchanged",
-      "lastSuccessAt": "2026-12-30T07:52:44Z",
+      "status": "changed",
+      "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
-        "added": [],
-        "removed": []
+        "added": [
+          "(1) 20吋前開行李箱：尺寸：34*26*54cm±5%(含輪高)；材質：ABS塑膠；鎖具：密碼鎖",
+          "(1) 累積消費滿NT$5,000，享20吋前開行李箱；",
+          "(2) 24吋Moomin前開行李箱：尺寸：40*29*61cm±5%(含輪高)；材質：ABS塑膠；鎖具：密碼鎖",
+          "(2) 累積消費滿NT$15,000，享24吋Moomin前開行李箱",
+          "(擇優回饋乙個行李箱，不累贈)。",
+          "/ CAFE!N / %Arabica / COMPOSE COFFEE /"
+        ],
+        "removed": [
+          "*含原太陽卡/玫瑰卡(切換刷)、@GoGo卡、FlyGo卡、玫瑰Giving卡、大買家聯名卡、Woojii卡(2026/9/1起適用)、三商美邦聯名卡(2026/10/1起適用)",
+          "2026/1/1 - 2026/12/31",
+          "2026/1/1-2026/12/31",
+          "2026/10/1-2026/12/31",
+          "2026/10/1~2026/12/31",
+          "2026/11/1-2026/12/31"
+        ]
       },
-      "hash": "ddc5ab65814371d8df34accf685dbdc0952bb27e2466191f6156f66b0bc9a7bf"
+      "hash": "897b3bc297992de44eab9c61844f11303e9ca0b30230d4c0ae34ec95d365b829",
+      "firstDetectedAt": "2026-12-31T07:55:34Z"
     },
     {
       "id": "line_rules",
       "name": "中信 LINE Pay 回饋計畫",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-30T07:52:44Z",
+      "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
           "*適用期間：2027/1/1~2027/12/31",
@@ -70,7 +85,7 @@
       "name": "中信 LINE Pay 旅遊加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-30T07:52:44Z",
+      "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
           "(2)加碼14%回饋上限1,000點",
@@ -97,7 +112,7 @@
       "name": "中信華航哩程與加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-30T07:52:44Z",
+      "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
           "*2026/9/16 起調整酬賓機票兌換標準，詳見中華航空官網說明",
@@ -124,7 +139,7 @@
       "name": "中信華航卡別福利",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/feature.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-30T07:52:44Z",
+      "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
           "中信華航聯名卡｜鼎尊／璀璨／商務御璽三大哩程卡比較｜全球航線機票 86 折起",
@@ -145,9 +160,9 @@
     }
   ],
   "summary": {
-    "unchanged": 1,
+    "unchanged": 0,
     "baseline": 0,
-    "changed": 4,
+    "changed": 5,
     "errors": 1
   }
 }
