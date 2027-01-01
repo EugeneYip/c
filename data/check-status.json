@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-31T07:55:34Z",
+  "checkedAt": "2027-01-01T08:11:12Z",
   "manualReviewedAt": "2026-11-21",
   "method": "Official website text fingerprint; detects differences, never authorizes changed rewards.",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Richart 權益及注意事項",
       "url": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20261103171652257/index.html",
       "status": "changed",
-      "lastSuccessAt": "2026-12-31T07:55:34Z",
+      "lastSuccessAt": "2027-01-01T08:11:12Z",
       "diff": {
         "added": [
           "(1) 20吋前開行李箱：尺寸：34*26*54cm±5%(含輪高)；材質：ABS塑膠；鎖具：密碼鎖",
@@ -35,7 +35,7 @@
       "id": "line_rules",
       "name": "中信 LINE Pay 回饋計畫",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
-      "status": "changed",
+      "status": "error",
       "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
@@ -55,8 +55,8 @@
           "LINE Pay 卡 LINE POINTS 回饋計劃適用期間自民國115年1月1日起至民國115年12月31日止。"
         ]
       },
-      "hash": "da0b0780a11aa19a7be53bcc55edb593925de1b19237aa74e40b04d68e9b181f",
-      "firstDetectedAt": "2026-12-30T07:52:44Z"
+      "error": "URLError: <urlopen error timed out>",
+      "needsManualReview": true
     },
     {
       "id": "line_offers",
@@ -77,14 +77,14 @@
           "現折NT500元+ LINE POINTS 5%"
         ]
       },
-      "error": "RuntimeError: Mandatory official rule markers were not found",
+      "error": "URLError: <urlopen error timed out>",
       "needsManualReview": true
     },
     {
       "id": "line_travel",
       "name": "中信 LINE Pay 旅遊加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/page_travel.html",
-      "status": "changed",
+      "status": "error",
       "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
@@ -104,14 +104,14 @@
           "+ LINE POINTS 5%"
         ]
       },
-      "hash": "e230a0db41ce94ce4066d29557f526a1193540f7509690399663580638c9b394",
-      "firstDetectedAt": "2026-11-30T09:50:22Z"
+      "error": "URLError: <urlopen error timed out>",
+      "needsManualReview": true
     },
     {
       "id": "air_rules",
       "name": "中信華航哩程與加碼",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/index.html",
-      "status": "changed",
+      "status": "error",
       "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
@@ -131,14 +131,14 @@
           "新戶核卡30天消費滿額NT888元"
         ]
       },
-      "hash": "6b4f6357819774c3e3aaa55881bcae7e9e2bd1c8da39ed9caec96149927ad42c",
-      "firstDetectedAt": "2026-12-30T07:52:44Z"
+      "error": "URLError: <urlopen error timed out>",
+      "needsManualReview": true
     },
     {
       "id": "air_perks",
       "name": "中信華航卡別福利",
       "url": "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/CTBCCI/feature.html",
-      "status": "changed",
+      "status": "error",
       "lastSuccessAt": "2026-12-31T07:55:34Z",
       "diff": {
         "added": [
@@ -155,14 +155,14 @@
           "海外全程險 NT 1,000 萬元"
         ]
       },
-      "hash": "9229247a467842751d6888a7705ae076a3138dfccb9d7d6f9e4c2013120c4489",
-      "firstDetectedAt": "2026-12-30T07:52:44Z"
+      "error": "URLError: <urlopen error timed out>",
+      "needsManualReview": true
     }
   ],
   "summary": {
     "unchanged": 0,
     "baseline": 0,
-    "changed": 5,
-    "errors": 1
+    "changed": 1,
+    "errors": 5
   }
 }
