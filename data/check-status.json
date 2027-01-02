@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T08:11:12Z",
+  "checkedAt": "2027-01-02T07:41:54Z",
   "manualReviewedAt": "2026-11-21",
   "method": "Official website text fingerprint; detects differences, never authorizes changed rewards.",
   "sources": [
@@ -9,7 +9,7 @@
       "name": "Richart 權益及注意事項",
       "url": "https://mkp.taishinbank.com.tw/TsCms/marketing/expose/WM_20261103171652257/index.html",
       "status": "changed",
-      "lastSuccessAt": "2027-01-01T08:11:12Z",
+      "lastSuccessAt": "2027-01-02T07:41:54Z",
       "diff": {
         "added": [
           "(1) 20吋前開行李箱：尺寸：34*26*54cm±5%(含輪高)；材質：ABS塑膠；鎖具：密碼鎖",
